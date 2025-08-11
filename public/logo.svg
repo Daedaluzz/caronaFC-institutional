@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024">
+  <defs>
+    <style>
+      .d {
+        fill: url(#c);
+      }
+
+      .d, .e {
+        stroke-width: 0px;
+      }
+
+      .e {
+        fill: url(#b);
+      }
+    </style>
+    <linearGradient id="b" data-name="Gradiente sem nome 5" x1="133.96" y1="512" x2="468.4" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00c6dc"/>
+      <stop offset="1" stop-color="#c4fe06"/>
+    </linearGradient>
+    <linearGradient id="c" data-name="Gradiente sem nome 5" x1="1013.18" y1="429.16" x2="736.61" y2="429.16" xlink:href="#b"/>
+  </defs>
+  <path class="e" d="M584.58,277.68h-.09c-3.33-67.27-29.66-133.8-79.74-186.56C393.5-26.04,208.33-30.84,91.16,80.32c-117.16,111.25-122.06,296.42-10.81,413.59l502.83,529.83c.54.57,1.49.19,1.49-.59l-.09-742.13v-3.33ZM463.34,712.43L188.41,422.72c-66.8-70.39-63.13-182.01,12.57-242.73,65.2-52.29,160.76-46.71,219.41,15,27.81,29.29,42.5,66.25,44.35,103.67v1.85c.06,5.1.04,9.45,0,13.68l.09,397.65c0,.78-.95,1.16-1.49.59Z"/>
+  <path class="d" d="M699.12,300.48c-.18,4.58-.21,9.15,0,13.72l-.08,399.77,280.2-295.2c61.79-65.1,59.11-167.97-5.99-229.77-65.1-61.79-167.97-59.11-229.77,5.99-27.81,29.3-42.44,66.25-44.32,103.66l-.04,1.82Z"/>
+</svg>
